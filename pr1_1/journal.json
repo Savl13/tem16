@@ -1,0 +1,16 @@
+[
+  {
+    "FullName": "Иванов Иван",
+    "CourseName": "Математика",
+    "Grade": 9,
+    "Comment": "Отлично",
+    "IsPresent": true
+  },
+  {
+    "FullName": "Петров Петр",
+    "CourseName": "Информатика",
+    "Grade": 7,
+    "Comment": "Хорошо",
+    "IsPresent": true
+  }
+]
